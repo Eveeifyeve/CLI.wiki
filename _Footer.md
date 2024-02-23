@@ -1,0 +1,1 @@
+**This Project Licensed Under BSD Clause 2. All rights (c) 2024 Eveeifyeve**
